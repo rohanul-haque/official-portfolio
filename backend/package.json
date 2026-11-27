@@ -4,7 +4,9 @@
   "main": "Server.js",
   "type": "module",
   "scripts": {
-    "dev": "nodemon Server.js"
+    "dev": "nodemon Server.js",
+    "start": "node Server.js",
+    "seed": "node seed.js"
   },
   "keywords": [],
   "author": "Rohanul Haque",

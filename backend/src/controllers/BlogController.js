@@ -29,6 +29,7 @@ export const createBlog = async (req, res) => {
       blog,
     });
   } catch (error) {
+    console.error(error);
     return res.status(500).json({
       success: false,
       message: "Blog upload failed",
